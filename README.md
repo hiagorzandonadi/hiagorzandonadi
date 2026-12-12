@@ -28,6 +28,14 @@ Um assistente que você chama pela voz e que fica no entalho do topo da tela, ti
 
 ---
 
+### 🚀 CotaSonic
+
+**Fundador e desenvolvedor do CotaSonic**, app para Windows usado por **mais de 300 lojas**.
+
+👉 **[Ver o CotaSonic](https://github.com/hiagorzandonadi/cotasonic-app)**
+
+---
+
 ### 🛠️ Com o que eu trabalho
 
 ![Electron](https://img.shields.io/badge/Electron-191970?style=flat-square&logo=electron&logoColor=white)
