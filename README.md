@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://kobiia.com.br"><img src="./banner.svg" width="100%" alt="Hiagor Zandonadi, fundador do Kobi e do CotaSonic" /></a>
+  <a href="https://kobiia.com.br"><img src="./kobi-banner.svg" width="100%" alt="Hiagor Zandonadi, fundador do Kobi e do CotaSonic" /></a>
 </p>
 
 <p align="center">
-  <img src="./digitando.svg" alt="Criei o Kobi, fundador do CotaSonic" />
+  <img src="./kobi-digitando.svg" alt="Criei o Kobi, fundador do CotaSonic" />
 </p>
 
 <p align="center">
