@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://kobiia.com.br/kobi-icon.png" width="96" alt="Kobi" />
+<img src="https://raw.githubusercontent.com/hiagorzandonadi/kobi/main/kobi-icon.png" width="96" alt="Kobi" />
 
 # Oi, eu sou o Hiagor 👋
 
