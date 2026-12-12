@@ -41,14 +41,14 @@
   <circle class="b2" cx="180" cy="280" r="240" fill="url(#glow2)"/>
 
   <!-- Kobi -->
-  <g transform="translate(905 75)" class="in">
+  <g transform="translate(905 75)"><g class="in">
     <rect x="0" y="0" width="170" height="150" rx="44" fill="#1B1E36" stroke="#2C3160" stroke-width="3"/>
     <rect x="22" y="36" width="126" height="78" rx="34" fill="#0D0E1A"/>
     <ellipse class="eye" cx="62" cy="75" rx="15" ry="17" fill="#9BF35A"/>
     <ellipse class="eye" cx="108" cy="75" rx="15" ry="17" fill="#9BF35A"/>
     <line x1="120" y1="0" x2="134" y2="-26" stroke="#2C3160" stroke-width="6" stroke-linecap="round"/>
     <circle class="ant" cx="136" cy="-30" r="9" fill="#9BF35A"/>
-  </g>
+  </g></g>
 
   <text x="80" y="108" class="in" font-size="22" font-weight="600" fill="#9BF35A" letter-spacing="4">OI, EU SOU O</text>
   <text x="76" y="178" class="in d2" font-size="74" font-weight="800" fill="url(#t)">Hiagor Zandonadi</text>
