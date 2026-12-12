@@ -1,12 +1,9 @@
-<!-- Cabeçalho -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9BF35A,50:5AD8FF,100:B78CFF&height=220&section=header&text=Hiagor%20Zandonadi&fontSize=56&fontColor=0D0E1A&fontAlignY=36&desc=Fundador%20do%20Kobi%20%26%20do%20CotaSonic&descSize=20&descAlignY=58&animation=fadeIn" width="100%" alt="Hiagor Zandonadi" />
+  <a href="https://kobiia.com.br"><img src="./banner.svg" width="100%" alt="Hiagor Zandonadi, fundador do Kobi e do CotaSonic" /></a>
 </p>
 
 <p align="center">
-  <a href="https://kobiia.com.br">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=9BF35A&center=true&vCenter=true&width=640&lines=Criei+o+Kobi+%F0%9F%A4%96+o+assistente+no+topo+da+tela;Fundador+do+CotaSonic+%F0%9F%9A%80+300%2B+lojas;Electron+%E2%80%A2+Node.js+%E2%80%A2+IA+de+voz;Feito+no+Brasil+%F0%9F%87%A7%F0%9F%87%B7" alt="Digitando" />
-  </a>
+  <img src="./digitando.svg" alt="Criei o Kobi, fundador do CotaSonic" />
 </p>
 
 <p align="center">
@@ -74,12 +71,7 @@
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hiagorzandonadi&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D0E1A&title_color=9BF35A&icon_color=5AD8FF&text_color=F1F3FF&locale=pt-br" />
   <img height="170" src="https://streak-stats.demolab.com?user=hiagorzandonadi&theme=tokyonight&hide_border=true&background=0D0E1A&ring=9BF35A&fire=FF5A6E&currStreakLabel=9BF35A&locale=pt_BR" />
-</p>
-
-<p align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=hiagorzandonadi&bg_color=0D0E1A&color=F1F3FF&line=9BF35A&point=5AD8FF&area=true&area_color=9BF35A&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es" />
 </p>
 
 <p align="center">
@@ -89,7 +81,4 @@
   </picture>
 </p>
 
-<!-- Rodapé -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B78CFF,50:5AD8FF,100:9BF35A&height=120&section=footer" width="100%" />
-</p>
+<p align="center"><b>Feito no Brasil 🇧🇷</b> · <a href="https://kobiia.com.br">kobiia.com.br</a></p>
