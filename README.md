@@ -50,6 +50,24 @@
       <a href="https://github.com/hiagorzandonadi/cotasonic-app"><img src="https://img.shields.io/badge/Ver_o_CotaSonic_→-FF5A6E?style=for-the-badge" /></a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top" align="center">
+      <a href="https://hiagorzandonadi.github.io/guara/"><img src="https://raw.githubusercontent.com/hiagorzandonadi/guara/main/capa.jpg" width="100%" alt="Guará, jogo 3D de sobrevivência" /></a>
+      <h3>🏝️ Guará</h3>
+      <p>Jogo 3D de <b>mundo aberto com zumbis</b>, para jogar com até quatro amigos. Criado por mim e pelo Juan.</p>
+      <p>
+        🔫 22 armas e 20 missões &nbsp;·&nbsp; 🏄 Corrida de prancha com 9 pistas<br/>
+        🎙️ Voz por proximidade e rádio &nbsp;·&nbsp; 📱 Roda no PC e no celular
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" />
+        <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" />
+        <img src="https://img.shields.io/github/downloads/hiagorzandonadi/guara/total?style=flat-square&color=E2301C&label=downloads" />
+      </p>
+      <a href="https://hiagorzandonadi.github.io/guara/"><img src="https://img.shields.io/badge/Jogar_o_Guará_→-E2301C?style=for-the-badge" /></a>
+      <a href="https://github.com/hiagorzandonadi/guara"><img src="https://img.shields.io/badge/Ver_o_projeto-24102C?style=for-the-badge" /></a>
+    </td>
+  </tr>
 </table>
 
 ---
